@@ -8,9 +8,9 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-adulthood-revie
 
 ## The entry
 
-> One star: adulthood arrived missing the instructions, the warranty, and, thirty years of bills later, me.
+> One star: adulthood arrived missing the instructions, the warranty, and me, thirty years of bills later, still not arrived.
 
-- 16 words, 105 characters, 105 bytes — one line, plain text, within the 25-word / 160-character limits.
+- 19 words, 123 characters, 123 bytes — one line, plain text, within the 25-word / 160-character limits.
 
 ## Why this line
 
