@@ -8,16 +8,16 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-adulthood-revie
 
 ## The entry
 
-> One star: adulthood arrived missing the instructions, the warranty, and — after thirty years of paying its bills — the adult.
+> One star: adulthood arrived missing the instructions, the warranty, and, thirty years of bills later, me.
 
-- 21 words, 125 characters, 129 bytes — one line, plain text, within the 25-word / 160-character limits.
+- 16 words, 105 characters, 105 bytes — one line, plain text, within the 25-word / 160-character limits.
 
 ## Why this line
 
 - **Review voice:** "One star" + "arrived missing" + a missing-parts complaint — a defective-product review, not a diary line.
 - **Specific adult experience:** paying the bills, for thirty years — the one chore every adult recognises.
-- **Two beats, semantic reframe:** beat one, the product arrived defective (no instructions, no warranty); beat two, after thirty years of paying for it, the missing part turns out to be *the adult* — the buyer realises they are the defective product.
-- **Strongest word at the end:** "the adult."
+- **Two beats, semantic reframe:** beat one, the product arrived defective (no instructions, no warranty); beat two, thirty years of bills later, the missing part turns out to be *me* — the reviewer realises they are the defective product.
+- **Strongest word at the end:** "me."
 
 ## Run
 
